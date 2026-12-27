@@ -3,7 +3,7 @@ export const FL=['vishna','kaisiya','grozde'];
 export const NAME={vishna:'Вишна',kaisiya:'Кайсия',grozde:'Грозде'};
 export const PACK={6:1190,12:2190,24:3990};
 export const SHIP={office:290,home:390},FREE=3500,ML=330;
-export const eur=c=>(c/100).toFixed(2).replace('.',',')+' €';
+export const eur=c=>(c/100).toFixed(2).replace('.',',')+' €';
 export const cans=n=>`${n} ${n===1?'кен':'кена'}`;
 export const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 export const calm=matchMedia('(prefers-reduced-motion:reduce)');

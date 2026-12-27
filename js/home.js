@@ -20,7 +20,8 @@ function tick(){
     else if(w!==wraps[0]){if(r.top<H*.6)enter(w);if(r.top<50)on=w.id}
     w._k=k}
   if(on!==cur){cur=on;hd.dataset.tone=TONE[on];$$('.nav a').forEach(a=>a.hash==='#'+on||(on==='magazin'&&a.hash==='#vkusove')?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
-  hd.classList.toggle('solid',on==='magazin'&&shopW.getBoundingClientRect().top<0);
+  const past=on==='za-nas'&&!flat&&$('#za-nas .sc').getBoundingClientRect().top<-8;
+  hd.classList.toggle('up',past);hd.classList.toggle('solid',on==='magazin'&&shopW.getBoundingClientRect().top<0);
   heroOn(on==='nachalo'&&($('#sastav')._k??0)<.9);bubblesOn($('#sastav').classList.contains('on')&&on!=='magazin'&&on!=='za-nas'&&($('#kutia')._k??0)<1);
 }
 const enter=w=>{if(w.classList.contains('on'))return;w.classList.add('on');$$('.lines',w).forEach(l=>l.classList.add('on'));w.dispatchEvent(new Event('enter'))};
