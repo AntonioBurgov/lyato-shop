@@ -27,7 +27,7 @@ function tick(){
 const enter=w=>{if(w.classList.contains('on'))return;w.classList.add('on');$$('.lines',w).forEach(l=>l.classList.add('on'));w.dispatchEvent(new Event('enter'))};
 let q=0;addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;tick()})},{passive:true});
 // къде да спре превъртането за всяка връзка
-const place=id=>{const el=document.getElementById(id);if(!el)return null;const w=el.closest('.sw');const base=w.offsetTop;
+const place=id=>{const el=document.getElementById(id);if(!el)return null;const w=el.closest('.sw');if(!w)return null;const base=w.offsetTop;
   if(w.classList.contains('wipe')&&!flat)return base+H+2;if(w===shopW&&el!==w){let y=0,e=el;while(e&&e!==shop){y+=e.offsetTop;e=e.offsetParent}return base+y-110}return base};
 const go=(id,soft=true)=>{const y=place(id);if(y===null)return;scrollTo({top:y,behavior:soft&&!calm.matches?'smooth':'instant'})};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href*="#"]');if(!a||a.pathname.replace(/index\.html$/,'')!==location.pathname.replace(/index\.html$/,''))return;const id=a.hash.slice(1);if(place(id)===null)return;e.preventDefault();history.replaceState(null,'','#'+id);go(id)});
