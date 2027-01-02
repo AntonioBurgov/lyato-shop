@@ -15,7 +15,7 @@ const ln=(t,i=0,tag='span')=>`<${tag} class="h ln" style="--i:${i}"><span><b cla
 const bagI='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8a3 3 0 0 1 6 0"/></svg>';
 const LINKS=[['nachalo','Начало'],['sastav','Състав'],['kutia','Кутия'],['vkusove','Вкусове'],['za-nas','За нас']];
 const page=({title,desc,body,js,tone='light',css='',noindex})=>`<!doctype html>
-<html lang="bg" class="nojs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="bg" class="nojs"><head><meta charset="utf-8"><script src="js/lang.js?v=1"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="https://antonioburgov.github.io/lyato-shop/assets/og.jpg"><meta property="og:locale" content="bg_BG">
 <meta name="theme-color" content="#C00435"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
